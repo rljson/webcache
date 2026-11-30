@@ -42,7 +42,7 @@
     "@rljson/io": "0.0.90",
     "@rljson/json": "0.0.23",
     "@rljson/rljson": "0.0.91",
-    "@rljson/server": "0.3.0",
+    "@rljson/server": "0.4.0",
     "undici": "^8.14.0"
   },
   "devDependencies": {
