@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@rljson/server': link:./.gg/ts_links/@rljson/server
+
 importers:
 
   .:
@@ -24,8 +27,8 @@ importers:
         specifier: 0.0.91
         version: 0.0.91
       '@rljson/server':
-        specifier: 0.4.0
-        version: 0.4.0
+        specifier: link:.gg/ts_links/@rljson/server
+        version: link:.gg/ts_links/@rljson/server
       undici:
         specifier: ^8.14.0
         version: 8.14.0
@@ -233,10 +236,6 @@ packages:
     resolution: {integrity: sha512-BD7RSM4UzCV53CcwscNFecxFx6wEarOQbOuFik2iPZoEEJCDXAkScxRS1DaGhNYmTzyADn3tB82/mnIAVRFhzA==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/db@0.1.6':
-    resolution: {integrity: sha512-lKPwCVYukT1qBXniac/+lAC1jWiCXCzJcOoSNYUP1FUGIX9cdpEnxDNbvKCyUv6AQxNrAlGsy9p43yYGCTkXwg==}
-    engines: {node: '>=22.14.0'}
-
   '@rljson/dna-rljson@0.4.0':
     resolution: {integrity: sha512-w5RpVjRv0719GBvotxmmMLyMgLF2UApbJx03ElkITJspjA9Prtf1y/mpPY3AqGpv0+q4UmxKesDUKRcGZpHGLA==}
     engines: {node: '>=22'}
@@ -263,10 +262,6 @@ packages:
 
   '@rljson/rljson@0.0.91':
     resolution: {integrity: sha512-vGdxit1sVYCnYlzVl7Oe7po+XjGJKOzUP/GinStM66BkVr8DuxWC53uJfzGGrliNNBx3Dcd1rWpinnk2x8eHnw==}
-    engines: {node: '>=22.14.0'}
-
-  '@rljson/server@0.4.0':
-    resolution: {integrity: sha512-Hjv8EIXwuxV0XztXxr/ZscMZXfzqLPtSQy+xz8m2bFUWG4VHDbR9lFK7meHJFkK6DCqzNjxqpgiVZWnxMXeU4g==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/validate@0.0.17':
@@ -671,9 +666,6 @@ packages:
   file-entry-cache@11.1.5:
     resolution: {integrity: sha512-+PFTHITI08JIGhnNpGNI8T8inUpgZfk3GNEqfT9R2zZV2iFXg3CvqzSl/uEhs7TSGujYRELEANyDvS8Fj7+S7Q==}
 
-  filtrex@3.1.0:
-    resolution: {integrity: sha512-mHzZ2wUISETF1OaEcNRiGz1ljuIV8c/C9td9qyAZ+wTwigkAk5RO9YrCxQKk5H9v7joDRFIBik9U5RTK9eXZ/A==}
-
   find-up@5.0.0:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
@@ -867,10 +859,6 @@ packages:
 
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
-
-  object-traversal@1.0.1:
-    resolution: {integrity: sha512-aLXtM9kbcG/ePyZfB45B0FrIdu1yy3udQjIVmp2IVl2np52dBK5ZZBhdyUKFT6neCutwDhCW/kQ+e/0K5n/Jhw==}
-    engines: {node: '>=10'}
 
   obug@3.0.0:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
@@ -1324,16 +1312,6 @@ snapshots:
       '@rljson/json': 0.0.23
       '@rljson/rljson': 0.0.91
 
-  '@rljson/db@0.1.6':
-    dependencies:
-      '@rljson/hash': 0.0.22
-      '@rljson/io': 0.0.90
-      '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
-      '@rljson/validate': 0.0.17
-      filtrex: 3.1.0
-      object-traversal: 1.0.1
-
   '@rljson/dna-rljson@0.4.0':
     dependencies:
       '@ggdna/dna-blog': 0.6.0
@@ -1368,16 +1346,6 @@ snapshots:
       '@rljson/hash': 0.0.22
       '@rljson/json': 0.0.23
       nanoid: 6.0.2
-
-  '@rljson/server@0.4.0':
-    dependencies:
-      '@rljson/bs': 0.1.3
-      '@rljson/db': 0.1.6
-      '@rljson/hash': 0.0.22
-      '@rljson/io': 0.0.90
-      '@rljson/json': 0.0.23
-      '@rljson/network': 0.0.29
-      '@rljson/rljson': 0.0.91
 
   '@rljson/validate@0.0.17':
     dependencies:
@@ -1759,8 +1727,6 @@ snapshots:
     dependencies:
       flat-cache: 6.1.23
 
-  filtrex@3.1.0: {}
-
   find-up@5.0.0:
     dependencies:
       locate-path: 6.0.0
@@ -1917,8 +1883,6 @@ snapshots:
     optional: true
 
   natural-compare@1.4.0: {}
-
-  object-traversal@1.0.1: {}
 
   obug@3.0.0: {}
 
