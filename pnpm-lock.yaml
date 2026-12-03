@@ -9,23 +9,23 @@ importers:
   .:
     dependencies:
       '@rljson/bs':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: 0.1.4
+        version: 0.1.4
       '@rljson/hash':
         specifier: 0.0.22
         version: 0.0.22
       '@rljson/io':
-        specifier: 0.0.90
-        version: 0.0.90
+        specifier: 0.0.92
+        version: 0.0.92
       '@rljson/json':
         specifier: 0.0.23
         version: 0.0.23
       '@rljson/rljson':
-        specifier: 0.0.91
-        version: 0.0.91
+        specifier: 0.0.92
+        version: 0.0.92
       '@rljson/server':
-        specifier: 0.4.0
-        version: 0.4.0
+        specifier: 0.5.1
+        version: 0.5.1
       undici:
         specifier: ^8.14.0
         version: 8.14.0
@@ -34,8 +34,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0)
       '@rljson/bs-fs':
-        specifier: 0.2.2
-        version: 0.2.2
+        specifier: 0.2.3
+        version: 0.2.3
       '@rljson/dna-rljson':
         specifier: ^0.4.0
         version: 0.4.0
@@ -61,32 +61,32 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@6.0.3)
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0(@types/node@26.6.11)
+        specifier: ^8.4.1
+        version: 8.4.1(@types/node@26.6.11)
       vite-plugin-dts:
         specifier: ^5.1.2
-        version: 5.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11))
+        version: 5.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11))
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11))
+        version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11))
 
 packages:
 
-  '@babel/helper-string-parser@7.29.15':
-    resolution: {integrity: sha512-C2FuapQ2Kh1OnVHAoLi5rD3GBJ8COb9Q609T6HEpLqaBAo560PDP5OxBE5dCI/h951MBO/+bCUYU5SZ+8ZlV+w==}
+  '@babel/helper-string-parser@7.29.17':
+    resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-validator-identifier@7.29.7':
-    resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
+  '@babel/helper-validator-identifier@7.29.17':
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/parser@7.29.15':
-    resolution: {integrity: sha512-RpKWyisHoP81twtSCgmE02iU0RnPcq1DN5bBEbpUePrjA9Q3wXhufnCJrrayPpoZieqFh3zyZQqwtSK0gGccRA==}
+  '@babel/parser@7.29.17':
+    resolution: {integrity: sha512-I+0olVqWMm9bimQJc/5B3jn1nivNDXtnMtDVs07XdHzZLcWa2N/mlCTPmAsQg95QcKoXSuFD2Yz4fwdtoyk7DQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/types@7.29.15':
-    resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==}
+  '@babel/types@7.29.17':
+    resolution: {integrity: sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==}
     engines: {node: '>=6.9.0'}
 
   '@bcoe/v8-coverage@1.0.2':
@@ -146,8 +146,8 @@ packages:
     resolution: {integrity: sha512-M+uFJ0gOFtaEKJH8UfL+GOKRj/XBctKAM0+bNWRFwZUqHmqQUP24xPhQ4HzNQ+dKZldU41zi1/5k3hnnHfW3AA==}
     engines: {node: '>=22'}
 
-  '@ggdna/dna-gg@2.0.0':
-    resolution: {integrity: sha512-tSbH7rJTHgL/2y85wUcuzvkx4HVzwiqFLVACFrJ9t59ZcDfZjs37Ze3alszsnmxKJz74sf7cIM4U181li6bBXA==}
+  '@ggdna/dna-gg@2.1.0':
+    resolution: {integrity: sha512-uiS4rPyIbSDQw+wIDVeXXOuyy+fHz62tMSHnkoC0O2c/gZLtEEUV4fBCGH/ogsVZMR7VERNs20Gu3q86uSTyBg==}
     engines: {node: '>=26'}
 
   '@ggdna/dna-github@0.3.0':
@@ -225,16 +225,16 @@ packages:
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
-  '@rljson/bs-fs@0.2.2':
-    resolution: {integrity: sha512-+DZ2bUq8xabONNdCCbhT1stVls8f8aSP01v2FwVXDqed5ecYgrH5kze1RTM/axwXZJonVtFk3lhw8+UW7SQ9qQ==}
+  '@rljson/bs-fs@0.2.3':
+    resolution: {integrity: sha512-B/TWHDG/pAD9hb+RwrHQzMS0bFZGkapEYBCpNG++5iEIqtqkaocRmv6cj9cxJoM83GC0fiEgC8zwI7DucTacrA==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/bs@0.1.3':
-    resolution: {integrity: sha512-BD7RSM4UzCV53CcwscNFecxFx6wEarOQbOuFik2iPZoEEJCDXAkScxRS1DaGhNYmTzyADn3tB82/mnIAVRFhzA==}
+  '@rljson/bs@0.1.4':
+    resolution: {integrity: sha512-Rfa0ODdHPvcbehOvHSWDzbLoP/AiJXWSbnwa0Okn9LpazoFy2v+UANXzmmoNJoOAkcj8FVoWE6pd/oat8J0avg==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/db@0.1.6':
-    resolution: {integrity: sha512-lKPwCVYukT1qBXniac/+lAC1jWiCXCzJcOoSNYUP1FUGIX9cdpEnxDNbvKCyUv6AQxNrAlGsy9p43yYGCTkXwg==}
+  '@rljson/db@0.3.1':
+    resolution: {integrity: sha512-hgRR8J4PLFm5VMNCrmUe3RX9ZM0jZT5QYgGIbOKQaAPDXFxmFsPAWAYQN8s9hysSXj3pgEJ3pQ1aCN2scCqaMg==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/dna-rljson@0.4.0':
@@ -245,8 +245,8 @@ packages:
     resolution: {integrity: sha512-TP9TPKeE4ksyRy4q7EUOyETLrqH9Vbk7PzT8nCosDV6d8p+17TwPlL2tPqDqchBzSvKy8cRB9az7oZ27L6i9kg==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/io@0.0.90':
-    resolution: {integrity: sha512-4TTmTv79l5CKkAt6c4NW6NkC35TvGTpfnxgaYTmy2Xi58K0o62fA2i7Fqo3pXIF0U59aaPUt34zO9VnSwNCZQw==}
+  '@rljson/io@0.0.92':
+    resolution: {integrity: sha512-BjCjZXFrHJMOuaiu+My8ForT5u5iuZrfYUmBMOCRlKWQvzzfwkZQ/KnMOd6CkA6XUtpqdIByAdsJ6w25ZXO8jA==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/is-ready@0.0.22':
@@ -261,16 +261,16 @@ packages:
     resolution: {integrity: sha512-sJ7mqtPq0TijcmOBUk3O+EVNYIDtfZYmfRkhTy1HUd8E1dgNs++V3is4VL2yuHvjB3An1+1SJmGc0mgpj2VS7Q==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/rljson@0.0.91':
-    resolution: {integrity: sha512-vGdxit1sVYCnYlzVl7Oe7po+XjGJKOzUP/GinStM66BkVr8DuxWC53uJfzGGrliNNBx3Dcd1rWpinnk2x8eHnw==}
+  '@rljson/rljson@0.0.92':
+    resolution: {integrity: sha512-Blg/40E3jQl4fg8n9V/6rj17+SnyCjdpd/Z2OkDe1qcMxL7HEoHg09q9EoL+WlkGImGFm4gzDsWteMdr790EEQ==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/server@0.4.0':
-    resolution: {integrity: sha512-Hjv8EIXwuxV0XztXxr/ZscMZXfzqLPtSQy+xz8m2bFUWG4VHDbR9lFK7meHJFkK6DCqzNjxqpgiVZWnxMXeU4g==}
+  '@rljson/server@0.5.1':
+    resolution: {integrity: sha512-ivZlXgvQKaru2iLzbZW8tKkiZd/lRbDG7FXoGF969gVbDvpE03j+WX0RjtwCCtgdVWhHb3ja7BxEXg0CXswJLw==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/validate@0.0.17':
-    resolution: {integrity: sha512-KXrk/C2Niqq+62KZUS8jQjUIjCREBE3SvwCV3iQMW2xPaahDkYv3Cj4oFuQ3jXJDyzrymo9HvrIo/qjZcayGbQ==}
+  '@rljson/validate@0.0.19':
+    resolution: {integrity: sha512-ZshBnXHoQmzsbJ8i8KzWlAiQyg85RtC8/91mTOAxoWqEJ07CiabYLdLnzp/49yCtafCbIAS0Jm3zwUmRTaz6+w==}
     engines: {node: '>=22.14.0'}
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
@@ -681,8 +681,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.4.4:
-    resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
+  flatted@3.5.1:
+    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
 
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
@@ -839,8 +839,8 @@ packages:
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
 
-  minimatch@11.0.9:
-    resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
   mlly@1.8.2:
@@ -1058,8 +1058,8 @@ packages:
       vite:
         optional: true
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1181,18 +1181,18 @@ packages:
 
 snapshots:
 
-  '@babel/helper-string-parser@7.29.15': {}
+  '@babel/helper-string-parser@7.29.17': {}
 
-  '@babel/helper-validator-identifier@7.29.7': {}
+  '@babel/helper-validator-identifier@7.29.17': {}
 
-  '@babel/parser@7.29.15':
+  '@babel/parser@7.29.17':
     dependencies:
-      '@babel/types': 7.29.15
+      '@babel/types': 7.29.17
 
-  '@babel/types@7.29.15':
+  '@babel/types@7.29.17':
     dependencies:
-      '@babel/helper-string-parser': 7.29.15
-      '@babel/helper-validator-identifier': 7.29.7
+      '@babel/helper-string-parser': 7.29.17
+      '@babel/helper-validator-identifier': 7.29.17
 
   '@bcoe/v8-coverage@1.0.2': {}
 
@@ -1219,7 +1219,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.9
+      minimatch: 11.0.10
     transitivePeerDependencies:
       - supports-color
 
@@ -1246,7 +1246,7 @@ snapshots:
 
   '@ggdna/dna-clean-code@0.6.0': {}
 
-  '@ggdna/dna-gg@2.0.0':
+  '@ggdna/dna-gg@2.1.0':
     dependencies:
       '@ggdna/dna-github': 0.3.0
       '@ggdna/dna-index': 0.4.0
@@ -1311,26 +1311,26 @@ snapshots:
 
   '@oxc-project/types@0.160.0': {}
 
-  '@rljson/bs-fs@0.2.2':
+  '@rljson/bs-fs@0.2.3':
     dependencies:
-      '@rljson/bs': 0.1.3
+      '@rljson/bs': 0.1.4
       '@rljson/hash': 0.0.22
       '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
+      '@rljson/rljson': 0.0.92
 
-  '@rljson/bs@0.1.3':
+  '@rljson/bs@0.1.4':
     dependencies:
       '@rljson/hash': 0.0.22
       '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
+      '@rljson/rljson': 0.0.92
 
-  '@rljson/db@0.1.6':
+  '@rljson/db@0.3.1':
     dependencies:
       '@rljson/hash': 0.0.22
-      '@rljson/io': 0.0.90
+      '@rljson/io': 0.0.92
       '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
-      '@rljson/validate': 0.0.17
+      '@rljson/rljson': 0.0.92
+      '@rljson/validate': 0.0.19
       filtrex: 3.1.0
       object-traversal: 1.0.1
 
@@ -1338,7 +1338,7 @@ snapshots:
     dependencies:
       '@ggdna/dna-blog': 0.6.0
       '@ggdna/dna-clean-code': 0.6.0
-      '@ggdna/dna-gg': 2.0.0
+      '@ggdna/dna-gg': 2.1.0
       '@ggdna/dna-guides': 0.4.0
       '@ggdna/dna-index': 0.4.0
       '@ggdna/dna-install': 0.5.0
@@ -1349,13 +1349,13 @@ snapshots:
     dependencies:
       '@rljson/json': 0.0.23
 
-  '@rljson/io@0.0.90':
+  '@rljson/io@0.0.92':
     dependencies:
       '@rljson/hash': 0.0.22
       '@rljson/is-ready': 0.0.22
       '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
-      '@rljson/validate': 0.0.17
+      '@rljson/rljson': 0.0.92
+      '@rljson/validate': 0.0.19
 
   '@rljson/is-ready@0.0.22': {}
 
@@ -1363,27 +1363,27 @@ snapshots:
 
   '@rljson/network@0.0.29': {}
 
-  '@rljson/rljson@0.0.91':
+  '@rljson/rljson@0.0.92':
     dependencies:
       '@rljson/hash': 0.0.22
       '@rljson/json': 0.0.23
       nanoid: 6.0.2
 
-  '@rljson/server@0.4.0':
+  '@rljson/server@0.5.1':
     dependencies:
-      '@rljson/bs': 0.1.3
-      '@rljson/db': 0.1.6
+      '@rljson/bs': 0.1.4
+      '@rljson/db': 0.3.1
       '@rljson/hash': 0.0.22
-      '@rljson/io': 0.0.90
+      '@rljson/io': 0.0.92
       '@rljson/json': 0.0.23
       '@rljson/network': 0.0.29
-      '@rljson/rljson': 0.0.91
+      '@rljson/rljson': 0.0.92
 
-  '@rljson/validate@0.0.17':
+  '@rljson/validate@0.0.19':
     dependencies:
       '@rljson/hash': 0.0.22
       '@rljson/json': 0.0.23
-      '@rljson/rljson': 0.0.91
+      '@rljson/rljson': 0.0.92
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
@@ -1532,7 +1532,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -1567,7 +1567,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11))
+      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -1575,14 +1575,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.1
 
-  '@vitest/mocker@5.1.2(vite@8.4.0(@types/node@26.6.11))':
+  '@vitest/mocker@5.1.2(vite@8.4.1(@types/node@26.6.11))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.0(@types/node@26.6.11)
+      vite: 8.4.1(@types/node@26.6.11)
 
   '@vitest/spy@5.1.2': {}
 
@@ -1711,7 +1711,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       natural-compare: 1.4.0
       optionator: 0.9.4
     transitivePeerDependencies:
@@ -1769,10 +1769,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.4.4
+      flatted: 3.5.1
       hookified: 1.15.1
 
-  flatted@3.4.4: {}
+  flatted@3.5.1: {}
 
   fsevents@2.3.3:
     optional: true
@@ -1891,11 +1891,11 @@ snapshots:
 
   magicast@0.5.5:
     dependencies:
-      '@babel/parser': 7.29.15
-      '@babel/types': 7.29.15
+      '@babel/parser': 7.29.17
+      '@babel/types': 7.29.17
       source-map-js: 1.3.0
 
-  minimatch@11.0.9:
+  minimatch@11.0.10:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.2
@@ -2052,7 +2052,7 @@ snapshots:
 
   undici@8.14.0: {}
 
-  unplugin-dts@1.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)):
+  unplugin-dts@1.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11)):
     dependencies:
       '@rollup/pluginutils': 5.5.1
       '@volar/typescript': 2.4.31(typescript@6.0.3)
@@ -2066,7 +2066,7 @@ snapshots:
       unplugin: 2.3.11
     optionalDependencies:
       rolldown: 1.3.4
-      vite: 8.4.0(@types/node@26.6.11)
+      vite: 8.4.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - supports-color
 
@@ -2081,11 +2081,11 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-plugin-dts@5.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)):
+  vite-plugin-dts@5.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11)):
     dependencies:
-      unplugin-dts: 1.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11))
+      unplugin-dts: 1.1.2(rolldown@1.3.4)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11))
     optionalDependencies:
-      vite: 8.4.0(@types/node@26.6.11)
+      vite: 8.4.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@rspack/core'
       - '@vue/language-core'
@@ -2095,7 +2095,7 @@ snapshots:
       - typescript
       - webpack
 
-  vite@8.4.0(@types/node@26.6.11):
+  vite@8.4.1(@types/node@26.6.11):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2107,10 +2107,10 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)):
+  vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.1(@types/node@26.6.11)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.0(@types/node@26.6.11))
+      '@vitest/mocker': 5.1.2(vite@8.4.1(@types/node@26.6.11))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2121,7 +2121,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@26.6.11)
+      vite: 8.4.1(@types/node@26.6.11)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.11
