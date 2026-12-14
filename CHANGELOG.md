@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### On `@rljson/server` 0.6.0
+
+- `@rljson/server` 0.6.0 and `@rljson/network` 0.1.0, so an application on
+  that server holds one copy of it. The server release adds a sync group mode
+  that is off unless a node is configured for it. The route member, the peer
+  reads and the fleet run on it unchanged, and no source of this package
+  changed.
+
 ### Built on the newest `@rljson` packages
 
 - `@rljson/io`, `@rljson/rljson` and `@rljson/server` are the newest
