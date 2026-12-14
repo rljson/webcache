@@ -12,11 +12,11 @@ importers:
         specifier: 0.1.4
         version: 0.1.4
       '@rljson/hash':
-        specifier: 0.0.22
-        version: 0.0.22
+        specifier: 0.0.23
+        version: 0.0.23
       '@rljson/io':
-        specifier: 0.0.92
-        version: 0.0.92
+        specifier: 0.0.93
+        version: 0.0.93
       '@rljson/json':
         specifier: 0.0.23
         version: 0.0.23
@@ -61,14 +61,14 @@ importers:
         specifier: ^8.75.0
         version: 8.75.0(eslint@10.17.0)(typescript@6.0.3)
       vite:
-        specifier: ^8.4.2
-        version: 8.4.2(@types/node@26.6.12)
+        specifier: ^8.4.3
+        version: 8.4.3(@types/node@26.6.12)
       vite-plugin-dts:
         specifier: ^5.1.2
-        version: 5.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12))
+        version: 5.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12))
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.2(@types/node@26.6.12))
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.3(@types/node@26.6.12))
 
 packages:
 
@@ -245,8 +245,16 @@ packages:
     resolution: {integrity: sha512-TP9TPKeE4ksyRy4q7EUOyETLrqH9Vbk7PzT8nCosDV6d8p+17TwPlL2tPqDqchBzSvKy8cRB9az7oZ27L6i9kg==}
     engines: {node: '>=22.14.0'}
 
+  '@rljson/hash@0.0.23':
+    resolution: {integrity: sha512-Tnwa0bDeF1kHp4p8fg3yLnltSPPa1EOS/zNuVB9AN8VD+zrUszFXILDzoekPNZtJpiiYKS2fpZ/PpuaGoIcZWQ==}
+    engines: {node: '>=22.14.0'}
+
   '@rljson/io@0.0.92':
     resolution: {integrity: sha512-BjCjZXFrHJMOuaiu+My8ForT5u5iuZrfYUmBMOCRlKWQvzzfwkZQ/KnMOd6CkA6XUtpqdIByAdsJ6w25ZXO8jA==}
+    engines: {node: '>=22.14.0'}
+
+  '@rljson/io@0.0.93':
+    resolution: {integrity: sha512-0NS3mpr4kIg3Cbd3ao/D64zK7jG0+8gVq3FHEbmuMQyhdXMwg1Gw7xZzXHHl3QYZbuRDik5qvcb2V+rwKzwoDw==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/is-ready@0.0.22':
@@ -271,6 +279,10 @@ packages:
 
   '@rljson/validate@0.0.19':
     resolution: {integrity: sha512-ZshBnXHoQmzsbJ8i8KzWlAiQyg85RtC8/91mTOAxoWqEJ07CiabYLdLnzp/49yCtafCbIAS0Jm3zwUmRTaz6+w==}
+    engines: {node: '>=22.14.0'}
+
+  '@rljson/validate@0.0.20':
+    resolution: {integrity: sha512-EjURdaW1mirjZ2w7xZChDz/yyE06FfzgnwZ0LI4s+BHFsJ+oSFS91IsRRCz7JqRBEI1fReXe9+2P9iOY61WOyw==}
     engines: {node: '>=22.14.0'}
 
   '@rolldown/binding-android-arm-eabi@1.4.0':
@@ -1051,8 +1063,8 @@ packages:
       vite:
         optional: true
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1343,6 +1355,10 @@ snapshots:
     dependencies:
       '@rljson/json': 0.0.23
 
+  '@rljson/hash@0.0.23':
+    dependencies:
+      '@rljson/json': 0.0.23
+
   '@rljson/io@0.0.92':
     dependencies:
       '@rljson/hash': 0.0.22
@@ -1350,6 +1366,14 @@ snapshots:
       '@rljson/json': 0.0.23
       '@rljson/rljson': 0.0.92
       '@rljson/validate': 0.0.19
+
+  '@rljson/io@0.0.93':
+    dependencies:
+      '@rljson/hash': 0.0.23
+      '@rljson/is-ready': 0.0.22
+      '@rljson/json': 0.0.23
+      '@rljson/rljson': 0.0.92
+      '@rljson/validate': 0.0.20
 
   '@rljson/is-ready@0.0.22': {}
 
@@ -1376,6 +1400,12 @@ snapshots:
   '@rljson/validate@0.0.19':
     dependencies:
       '@rljson/hash': 0.0.22
+      '@rljson/json': 0.0.23
+      '@rljson/rljson': 0.0.92
+
+  '@rljson/validate@0.0.20':
+    dependencies:
+      '@rljson/hash': 0.0.23
       '@rljson/json': 0.0.23
       '@rljson/rljson': 0.0.92
 
@@ -1559,7 +1589,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.2(@types/node@26.6.12))
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.3(@types/node@26.6.12))
 
   '@vitest/istanbul-lib-coverage@2.1.2': {}
 
@@ -1567,14 +1597,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.2
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12))':
+  '@vitest/mocker@5.1.2(vite@8.4.3(@types/node@26.6.12))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
 
   '@vitest/spy@5.1.2': {}
 
@@ -2038,7 +2068,7 @@ snapshots:
 
   undici@8.14.1: {}
 
-  unplugin-dts@1.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)):
+  unplugin-dts@1.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)):
     dependencies:
       '@rollup/pluginutils': 5.6.1
       '@volar/typescript': 2.4.33(typescript@6.0.3)
@@ -2052,7 +2082,7 @@ snapshots:
       unplugin: 2.3.11
     optionalDependencies:
       rolldown: 1.4.0
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
     transitivePeerDependencies:
       - supports-color
 
@@ -2067,11 +2097,11 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-plugin-dts@5.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)):
+  vite-plugin-dts@5.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)):
     dependencies:
-      unplugin-dts: 1.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12))
+      unplugin-dts: 1.1.2(rolldown@1.4.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12))
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@rspack/core'
       - '@vue/language-core'
@@ -2081,7 +2111,7 @@ snapshots:
       - typescript
       - webpack
 
-  vite@8.4.2(@types/node@26.6.12):
+  vite@8.4.3(@types/node@26.6.12):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2093,10 +2123,10 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.2(@types/node@26.6.12)):
+  vitest@5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.4.3(@types/node@26.6.12)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12))
+      '@vitest/mocker': 5.1.2(vite@8.4.3(@types/node@26.6.12))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2107,7 +2137,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.12)
+      vite: 8.4.3(@types/node@26.6.12)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12

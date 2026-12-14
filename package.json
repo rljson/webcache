@@ -38,8 +38,8 @@
   "packageManager": "pnpm@10.32.1",
   "dependencies": {
     "@rljson/bs": "0.1.4",
-    "@rljson/hash": "0.0.22",
-    "@rljson/io": "0.0.92",
+    "@rljson/hash": "0.0.23",
+    "@rljson/io": "0.0.93",
     "@rljson/json": "0.0.23",
     "@rljson/rljson": "0.0.92",
     "@rljson/server": "0.6.0",
@@ -56,7 +56,7 @@
     "eslint": "^10.17.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.1.2"
   }
