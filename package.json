@@ -42,14 +42,14 @@
     "@rljson/io": "0.0.92",
     "@rljson/json": "0.0.23",
     "@rljson/rljson": "0.0.92",
-    "@rljson/server": "0.5.1",
+    "@rljson/server": "0.6.0",
     "undici": "^8.14.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@rljson/bs-fs": "0.2.3",
     "@rljson/dna-rljson": "^0.4.0",
-    "@rljson/network": "0.0.29",
+    "@rljson/network": "0.1.0",
     "@tssuite/helix-js": "^0.9.0",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",

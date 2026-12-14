@@ -24,8 +24,8 @@ importers:
         specifier: 0.0.92
         version: 0.0.92
       '@rljson/server':
-        specifier: 0.5.1
-        version: 0.5.1
+        specifier: 0.6.0
+        version: 0.6.0
       undici:
         specifier: ^8.14.0
         version: 8.14.0
@@ -40,8 +40,8 @@ importers:
         specifier: ^0.4.0
         version: 0.4.0
       '@rljson/network':
-        specifier: 0.0.29
-        version: 0.0.29
+        specifier: 0.1.0
+        version: 0.1.0
       '@tssuite/helix-js':
         specifier: ^0.9.0
         version: 0.9.0
@@ -257,16 +257,16 @@ packages:
     resolution: {integrity: sha512-ViYo8zx0z/SomjpS2f+xK+tS7HTwZI1HzRarHpXO3spVjpaF+GKCa7HgDXoV/Wc+zsliDzo8wz7S5NFb0yZaow==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/network@0.0.29':
-    resolution: {integrity: sha512-sJ7mqtPq0TijcmOBUk3O+EVNYIDtfZYmfRkhTy1HUd8E1dgNs++V3is4VL2yuHvjB3An1+1SJmGc0mgpj2VS7Q==}
+  '@rljson/network@0.1.0':
+    resolution: {integrity: sha512-/HQNqquPnZH/WitrnYUyrV+SSpRHq4YvMqAha6wYPGtUcvUq5uHHgBVh1NMboA5sqBz3JXf9xPgVYnqufDWHCg==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/rljson@0.0.92':
     resolution: {integrity: sha512-Blg/40E3jQl4fg8n9V/6rj17+SnyCjdpd/Z2OkDe1qcMxL7HEoHg09q9EoL+WlkGImGFm4gzDsWteMdr790EEQ==}
     engines: {node: '>=22.14.0'}
 
-  '@rljson/server@0.5.1':
-    resolution: {integrity: sha512-ivZlXgvQKaru2iLzbZW8tKkiZd/lRbDG7FXoGF969gVbDvpE03j+WX0RjtwCCtgdVWhHb3ja7BxEXg0CXswJLw==}
+  '@rljson/server@0.6.0':
+    resolution: {integrity: sha512-k7gPGkPr9/MsIR/zPWQ0eRKi22pGfNC4uo5fLISDtjJD9A/5if5kBWJRrIRrOKh9tFqNMKJaFTf1bS88M6523w==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/validate@0.0.19':
@@ -1361,7 +1361,7 @@ snapshots:
 
   '@rljson/json@0.0.23': {}
 
-  '@rljson/network@0.0.29': {}
+  '@rljson/network@0.1.0': {}
 
   '@rljson/rljson@0.0.92':
     dependencies:
@@ -1369,14 +1369,14 @@ snapshots:
       '@rljson/json': 0.0.23
       nanoid: 6.0.2
 
-  '@rljson/server@0.5.1':
+  '@rljson/server@0.6.0':
     dependencies:
       '@rljson/bs': 0.1.4
       '@rljson/db': 0.3.1
       '@rljson/hash': 0.0.22
       '@rljson/io': 0.0.92
       '@rljson/json': 0.0.23
-      '@rljson/network': 0.0.29
+      '@rljson/network': 0.1.0
       '@rljson/rljson': 0.0.92
 
   '@rljson/validate@0.0.19':
